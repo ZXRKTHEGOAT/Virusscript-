@@ -1,0 +1,12 @@
+viruses = [
+    "Influenza",
+    "Coronavirus (COVID-19)",
+    "HIV",
+    "Ebola",
+    "Measles",
+    "Rabies",
+    "Hepatitis B"
+]
+
+for virus in viruses:
+    print(virus)
